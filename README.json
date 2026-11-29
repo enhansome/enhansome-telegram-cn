@@ -23,7 +23,7 @@
                     "open_issues": 36,
                     "owner": "python-telegram-bot",
                     "repo": "python-telegram-bot",
-                    "stars": 29621,
+                    "stars": 29625,
                     "topics": [
                       "bot",
                       "chatbot",
@@ -46,11 +46,11 @@
                     "id": 38095954,
                     "language": "Python",
                     "license": "GPL-2.0",
-                    "last_commit": "2026-11-26T18:24:23Z",
-                    "open_issues": 6,
+                    "last_commit": "2026-11-29T08:40:41Z",
+                    "open_issues": 5,
                     "owner": "eternnoir",
                     "repo": "pyTelegramBotAPI",
-                    "stars": 8801,
+                    "stars": 8800,
                     "topics": [
                       "bot-api",
                       "python-api",
@@ -185,7 +185,7 @@
                     "open_issues": 0,
                     "owner": "yagop",
                     "repo": "node-telegram-bot-api",
-                    "stars": 9219,
+                    "stars": 9218,
                     "topics": [
                       "api",
                       "bot",
@@ -558,7 +558,7 @@
                     "open_issues": 59,
                     "owner": "tucnak",
                     "repo": "telebot",
-                    "stars": 4652,
+                    "stars": 4653,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T18:34:24.605Z"
@@ -624,8 +624,8 @@
                     "id": 49610798,
                     "language": "Java",
                     "license": "MIT",
-                    "last_commit": "2026-11-24T22:58:24Z",
-                    "open_issues": 193,
+                    "last_commit": "2026-11-29T12:22:23Z",
+                    "open_issues": 194,
                     "owner": "rubenlagus",
                     "repo": "TelegramBots",
                     "stars": 5562,
@@ -713,7 +713,7 @@
                     "open_issues": 0,
                     "owner": "reo7sp",
                     "repo": "tgbot-cpp",
-                    "stars": 1191,
+                    "stars": 1192,
                     "topics": [
                       "bot",
                       "cpp",
@@ -819,7 +819,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T15:24:10.802Z",
+    "last_updated": "2026-11-29T15:26:28.984Z",
     "original_repository_info": {
       "archived": false,
       "description": "telegram 开发资源、机器人资源整理",
