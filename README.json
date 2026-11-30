@@ -19,11 +19,11 @@
                     "id": 38696925,
                     "language": "Python",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-27T16:49:18Z",
-                    "open_issues": 36,
+                    "last_commit": "2026-11-30T16:54:46Z",
+                    "open_issues": 38,
                     "owner": "python-telegram-bot",
                     "repo": "python-telegram-bot",
-                    "stars": 29625,
+                    "stars": 29627,
                     "topics": [
                       "bot",
                       "chatbot",
@@ -50,7 +50,7 @@
                     "open_issues": 5,
                     "owner": "eternnoir",
                     "repo": "pyTelegramBotAPI",
-                    "stars": 8800,
+                    "stars": 8802,
                     "topics": [
                       "bot-api",
                       "python-api",
@@ -181,11 +181,11 @@
                     "id": 38216778,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T19:39:31Z",
+                    "last_commit": "2026-11-30T10:22:14Z",
                     "open_issues": 0,
                     "owner": "yagop",
                     "repo": "node-telegram-bot-api",
-                    "stars": 9218,
+                    "stars": 9219,
                     "topics": [
                       "api",
                       "bot",
@@ -213,7 +213,7 @@
                     "open_issues": 74,
                     "owner": "telegraf",
                     "repo": "telegraf",
-                    "stars": 9216,
+                    "stars": 9215,
                     "topics": [
                       "bot",
                       "bot-api",
@@ -458,7 +458,7 @@
                     "open_issues": 12,
                     "owner": "php-telegram-bot",
                     "repo": "core",
-                    "stars": 4017,
+                    "stars": 4018,
                     "topics": [
                       "bot-api",
                       "hacktoberfest",
@@ -489,7 +489,7 @@
                     "open_issues": 25,
                     "owner": "irazasyed",
                     "repo": "telegram-bot-sdk",
-                    "stars": 3298,
+                    "stars": 3299,
                     "topics": [
                       "bot",
                       "bot-framework",
@@ -558,7 +558,7 @@
                     "open_issues": 59,
                     "owner": "tucnak",
                     "repo": "telebot",
-                    "stars": 4653,
+                    "stars": 4654,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T18:34:24.605Z"
@@ -624,11 +624,11 @@
                     "id": 49610798,
                     "language": "Java",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T12:22:23Z",
-                    "open_issues": 194,
+                    "last_commit": "2026-11-29T20:16:44Z",
+                    "open_issues": 195,
                     "owner": "rubenlagus",
                     "repo": "TelegramBots",
-                    "stars": 5562,
+                    "stars": 5563,
                     "topics": [
                       "java",
                       "java-library",
@@ -819,7 +819,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T15:26:28.984Z",
+    "last_updated": "2026-11-30T18:58:33.202Z",
     "original_repository_info": {
       "archived": false,
       "description": "telegram 开发资源、机器人资源整理",
